@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>UEFA CHAMPIONS LEAGUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>PRONÓSTICOS CHAMPIONS LEAGUE</h1>
+
+    <p>Resultados recientes:</p>
+    <ul>
+        <li>Real Madrid vs Manchester City → Resultado: <strong>1‑2</strong> (Madrid avanza, global 5‑1) 🟦</li>
+    </ul>
+
+    <p>Próximos partidos de cuartos de final:</p>
+    <ul>
+        <li id="p1">Real Madrid vs Bayern Múnich → Pronóstico: <span class="resultado"></span></li>
+        <li id="p2">Paris SG vs Liverpool → Pronóstico: <span class="resultado"></span></li>
+        <li id="p3">Barcelona vs Atlético de Madrid → Pronóstico: <span class="resultado"></span></li>
+        <li id="p4">Sporting CP vs Arsenal → Pronóstico: <span class="resultado"></span></li>
+    </ul>
+
+    <button onclick="generarPronosticos()">GENERAR PRONÓSTICOS</button>
+
+<script>
+function generarPronosticos() {
+    const pronosticos = [
+        "Real Madrid gana 2‑1",      // Madrid sigue adelante
+        "Paris SG gana 3‑2",
+        "Atlético de Madrid gana 1‑0", // Barcelona eliminado por la mínima
+        "Arsenal gana 1‑0"
+    ];
+    document.getElementById("p1").querySelector(".resultado").innerText = pronosticos[0];
+    document.getElementById("p2").querySelector(".resultado").innerText = pronosticos[1];
+    document.getElementById("p3").querySelector(".resultado").innerText = pronosticos[2];
+    document.getElementById("p4").querySelector(".resultado").innerText = pronosticos[3];
+}
+</script>
+
+</body>
+</html>

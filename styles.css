@@ -1,0 +1,60 @@
+body {
+    background-image: url('champ.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #FFFF66; /* amarillo claro uniforme */
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.35); /* overlay suave para contraste */
+    z-index: 0;
+}
+
+h1, p, button {
+    position: relative;
+    z-index: 1;
+    color: #FFFF66; /* TODO amarillo claro */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8); /* mantiene legibilidad */
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+button {
+    background-color: #FFFF66; /* amarillo claro */
+    color: #1437c1; /* texto del botón */
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(255, 255, 102, 0.7); /* efecto hover amarillo */
+}
